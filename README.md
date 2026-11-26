@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tanmay Khanna</h1>
-<h3 align="center">Software Developer - FullStack, Bitcoin and AI</h3>
+<h3 align="center">Software Developer - FullStack and Agentic AI</h3>
 
 ## 🙋🏻‍♂️About Me:
 - 💻 Currently working on [Reliability-Lab](https://github.com/TomLucasakaTGeek/Reliability-Lab): AI evaluation, tracing, and regression testing framework
